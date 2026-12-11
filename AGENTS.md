@@ -2,7 +2,11 @@
 
 This file is the project entry point for general AI agents.
 
+**For Marp / Markdown slides, read [`skills/marp-master/SKILL.md`](skills/marp-master/SKILL.md) instead and ignore the PPTX rules below.**
+
 **You MUST read [`skills/ppt-master/SKILL.md`](skills/ppt-master/SKILL.md) before any PPT generation task or repo modification.** It owns global execution discipline and points to the route selector; after routing, the selected runtime authority owns its steps, gates, and commands.
+
+**Python runs through uv**: in this repository, replace `python3` (or `python`) in every documented command with `uv run --no-project --with-requirements <repo>/skills/ppt-master/requirements.txt python`. This overrides any instruction to fall back to a system Python.
 
 **Repository execution anchor**: resolve the absolute repository root from this
 file's supplied path and retain the absolute `skills/ppt-master` root before the
@@ -77,6 +81,7 @@ For Generate PPTX serial post-processing and export, follow [`generate-pptx.md`]
 
 ## Core Directories
 
+- `skills/marp-master/` — Marp slide skill, independent of the PPTX routes.
 - `skills/ppt-master/SKILL.md` — global discipline and route-entry authority.
 - `skills/ppt-master/workflows/generate-pptx.md` — Generate PPTX Step 1–7 authority.
 - `skills/ppt-master/references/` — role cores plus conditionally loaded role and technical modules.

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="sans-serif" font-size="26" fill="none" stroke="#222" stroke-width="3">
+  <title>Mass-spring-damper model</title>
+  <path d="M40 80V280M40 280H440" stroke-width="5"/>
+  <path d="M40 140H70L80 120L100 160L120 120L140 160L160 120L180 160L190 140H220"/>
+  <path d="M40 230H120M120 205V255M120 205H160M120 255H160M140 215V245M140 230H220"/>
+  <rect x="220" y="100" width="120" height="170" fill="#dce8f3" stroke="#1f4e79"/>
+  <circle cx="250" cy="275" r="5"/><circle cx="310" cy="275" r="5"/>
+  <path d="M340 185H420M408 177L420 185L408 193"/>
+  <path d="M280 85V55M280 70H350M338 62L350 70L338 78"/>
+  <g fill="#222" stroke="none" text-anchor="middle">
+    <text x="130" y="105">k</text><text x="130" y="195">c</text>
+    <text x="280" y="195">m</text><text x="385" y="168">F(t)</text><text x="370" y="78">x</text>
+  </g>
+</svg>
